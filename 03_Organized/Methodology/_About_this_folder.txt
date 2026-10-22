@@ -1,0 +1,19 @@
+FOLDER: Methodology
+
+What this folder means:
+Algorithm methodology (base algorithms SMA, PSO, GWO, WOA), the multilevel-thresholding pipeline
+with Kapur/other entropy, and image-quality metrics (PSNR/SSIM).
+
+10 document(s). Files are copies named by the exact title printed on each PDF; the original files were not changed.
+See 00_Reports/Placement_Log.md for the reason each document is here, and 04_Evidence for the exact passages to highlight.
+
+- D14  Mao et al. (2021)  -  Caries and Restoration Detection Using Bitewing Film Based on Transfer Learning with CNNs.pdf
+- D19  Lin et al. (2021)  -  Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf
+- D21  Mirjalili et al. (2014)  -  Grey Wolf Optimizer.pdf
+- D23  Abdel-Basset et al. (2020)  -  HSMA_WOA - a hybrid novel Slime mould algorithm with whale optimization algorithm for tackling the image segmentation problem of chest....pdf
+- D25  Wang et al. (2024)  -  Improved Latin hypercube sampling initialization-based whale optimization algorithm for COVID-19 X-ray multi-threshold image segmentation.pdf
+- D30  Jiang et al. (2023)  -  Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf
+- D33  Kennedy & Eberhart (1995)  -  Particle Swarm Optimization.pdf
+- D35  Li et al. (2020)  -  Slime mould algorithm - A new method for stochastic optimization.pdf
+- D36  Bei et al. (2024)  -  Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf
+- D37  Mirjalili & Lewis (2016)  -  The Whale Optimization Algorithm.pdf

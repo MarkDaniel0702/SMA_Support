@@ -1,0 +1,26 @@
+FOLDER: Validation
+
+What this folder means:
+Papers that validate an SMA enhancement with ablation, Wilcoxon / Friedman tests, benchmark suites,
+or comparison with the standard algorithm.
+
+17 document(s). Files are copies named by the exact title printed on each PDF; the original files were not changed.
+See 00_Reports/Placement_Log.md for the reason each document is here, and 04_Evidence for the exact passages to highlight.
+
+- D01  Tang et al. (2021)  -  A Modified Slime Mould Algorithm for Global Optimization.pdf
+- D02  Lai et al. (2026)  -  A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf
+- D05  Li et al. (2023)  -  Advanced slime mould algorithm incorporating differential evolution and Powell mechanism for engineering design.pdf
+- D06  Xiong et al. (2024)  -  An effective method for global optimization - Improved slime mould algorithm combine multiple strategies.pdf
+- D07  Sun et al. (2024)  -  An efficient weighted slime mould algorithm for engineering optimization.pdf
+- D08  Deng & Liu (2023)  -  An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf
+- D13  Zhou et al. (n.d.)  -  Boosted local dimensional mutation and all-dimensional neighborhood slime mould algorithm for feature selection.pdf
+- D19  Lin et al. (2021)  -  Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf
+- D20  Conteh & Du (2025)  -  Enhanced slime mould algorithm with chaotic and orthogonal optimization-based learning for improved severity prediction accuracy in malaria....pdf
+- D22  Li et al. (2024)  -  HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf
+- D23  Abdel-Basset et al. (2020)  -  HSMA_WOA - a hybrid novel Slime mould algorithm with whale optimization algorithm for tackling the image segmentation problem of chest....pdf
+- D25  Wang et al. (2024)  -  Improved Latin hypercube sampling initialization-based whale optimization algorithm for COVID-19 X-ray multi-threshold image segmentation.pdf
+- D26  Zhang et al. (2023)  -  Improved slime mould algorithm based on hybrid strategy optimization of Cauchy mutation and simulated annealing.pdf
+- D27  Kaveh et al. (2022)  -  Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf
+- D30  Jiang et al. (2023)  -  Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf
+- D31  Duan et al. (2025)  -  Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems.pdf
+- D36  Bei et al. (2024)  -  Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf

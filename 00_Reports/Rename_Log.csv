@@ -1,0 +1,30 @@
+﻿ID,Action,Old path,New path,SHA-256
+D40,MOVE+RENAME,06_Downloads\Antipov_Doerr_2021_Precise_Runtime_Analysis_Plateau_Functions.pdf,01_Deduplicated\Precise Runtime Analysis for Plateau Functions.pdf,96c8bdc1d366fd5027b89a7d3ff3a2855b6d59b80523801de97e48205de61d5f
+D40,COPY,01_Deduplicated\Precise Runtime Analysis for Plateau Functions.pdf,03_Organized\Objective 2\Precise Runtime Analysis for Plateau Functions.pdf,96c8bdc1d366fd5027b89a7d3ff3a2855b6d59b80523801de97e48205de61d5f
+D41,MOVE+RENAME,06_Downloads\Auger_Hansen_2005_Restart_CMA-ES_IPOP.pdf,01_Deduplicated\A Restart CMA Evolution Strategy With Increasing Population Size.pdf,550bd4f629345e025a85bae0e3dced77eba09b280ef1b1555a5c61833a9dcfd2
+D41,COPY,01_Deduplicated\A Restart CMA Evolution Strategy With Increasing Population Size.pdf,03_Organized\Objective 3\A Restart CMA Evolution Strategy With Increasing Population Size.pdf,550bd4f629345e025a85bae0e3dced77eba09b280ef1b1555a5c61833a9dcfd2
+D42,MOVE+RENAME,06_Downloads\Doerr_Doerr_Lengler_2019_Self-Adjusting_Mutation_Rates_GECCO.pdf,01_Deduplicated\Self-Adjusting Mutation Rates with Provably Optimal Success Rules.pdf,f49b229b8a0b4f5f442a41725632f6d6fb0d6fd2d2047db7f366305c602062d2
+D42,COPY,01_Deduplicated\Self-Adjusting Mutation Rates with Provably Optimal Success Rules.pdf,03_Organized\Objective 3\Self-Adjusting Mutation Rates with Provably Optimal Success Rules.pdf,f49b229b8a0b4f5f442a41725632f6d6fb0d6fd2d2047db7f366305c602062d2
+D43,MOVE+RENAME,06_Downloads\Eiben_Hinterding_Michalewicz_1999_Parameter_Control_EAs_manuscript.pdf,01_Deduplicated\Parameter Control in Evolutionary Algorithms.pdf,d714bc469f5718231fc89efb77b1ee9df16cce693d96954b6249eb7e4fd55bbc
+D43,COPY,01_Deduplicated\Parameter Control in Evolutionary Algorithms.pdf,03_Organized\SOP3\Parameter Control in Evolutionary Algorithms.pdf,d714bc469f5718231fc89efb77b1ee9df16cce693d96954b6249eb7e4fd55bbc
+D44,MOVE+RENAME,06_Downloads\Hu_Han_Zhang_2024_Modified_Gray_Wolf_Optimizer_Biomimetics.pdf,01_Deduplicated\Multi-Level Thresholding Color Image Segmentation Using Modified Gray Wolf Optimizer.pdf,4e91fa4af09fe1517eeff0ac5a66b133702bbf92589f893ec2fe30180a6a1937
+D44,COPY,01_Deduplicated\Multi-Level Thresholding Color Image Segmentation Using Modified Gray Wolf Optimizer.pdf,03_Organized\Objective 2\Multi-Level Thresholding Color Image Segmentation Using Modified Gray Wolf Optimizer.pdf,4e91fa4af09fe1517eeff0ac5a66b133702bbf92589f893ec2fe30180a6a1937
+D45,MOVE+RENAME,06_Downloads\Jansen_Wegener_2001_Plateaus_of_Constant_Fitness.pdf,01_Deduplicated\Evolutionary Algorithms - How to Cope With Plateaus of Constant Fitness and When to Reject Strings of the Same Fitness.pdf,df37f1f27bb1efc60fe470824a6865e3f3188fd8cd1b6781a8d4817841ce0d8b
+D45,COPY,01_Deduplicated\Evolutionary Algorithms - How to Cope With Plateaus of Constant Fitness and When to Reject Strings of the Same Fitness.pdf,03_Organized\Objective 2\Evolutionary Algorithms - How to Cope With Plateaus of Constant Fitness and When to Reject Strings of the Same Fitness.pdf,df37f1f27bb1efc60fe470824a6865e3f3188fd8cd1b6781a8d4817841ce0d8b
+D46,MOVE+RENAME,06_Downloads\Kern_et_al_2004_Learning_Probability_Distributions.pdf,01_Deduplicated\Learning Probability Distributions in Continuous Evolutionary Algorithms - A Comparative Review.pdf,938545a1497929abd3d88226023312a8cc9a71cdcb9eca866e020fe0080256e8
+D46,COPY,01_Deduplicated\Learning Probability Distributions in Continuous Evolutionary Algorithms - A Comparative Review.pdf,03_Organized\Objective 3\Learning Probability Distributions in Continuous Evolutionary Algorithms - A Comparative Review.pdf,938545a1497929abd3d88226023312a8cc9a71cdcb9eca866e020fe0080256e8
+D47,MOVE+RENAME,06_Downloads\Okulewicz_Zaborski_Mandziuk_2022_Self-Adapting_PSO_preprint.pdf,01_Deduplicated\Self-Adapting Particle Swarm Optimization for continuous black box optimization.pdf,1f0082614bd6905eb6351350cd893f5e91680508ab090971cde535dc5a6347f4
+D47,COPY,01_Deduplicated\Self-Adapting Particle Swarm Optimization for continuous black box optimization.pdf,03_Organized\Objective 3\Self-Adapting Particle Swarm Optimization for continuous black box optimization.pdf,1f0082614bd6905eb6351350cd893f5e91680508ab090971cde535dc5a6347f4
+D48,MOVE+RENAME,06_Downloads\Watanabe_2023_1+1-CMA-ES_with_Margin_GECCO.pdf,01_Deduplicated\(1+1)-CMA-ES with Margin for Discrete and Mixed-Integer Problems.pdf,0f9d01533dbec7e166573379276db9da4cd039a0c709f546a28a82db5df1a59a
+D48,COPY,01_Deduplicated\(1+1)-CMA-ES with Margin for Discrete and Mixed-Integer Problems.pdf,03_Organized\Objective 3\(1+1)-CMA-ES with Margin for Discrete and Mixed-Integer Problems.pdf,0f9d01533dbec7e166573379276db9da4cd039a0c709f546a28a82db5df1a59a
+,MOVE,ESMA_Panel_Revision_Papers.md,07_ESMA_Revision\ESMA_Panel_Revision_Papers.md,
+,MOVE,ESMA_Pseudocode_Changes.md,07_ESMA_Revision\ESMA_Pseudocode_Changes.md,
+,MOVE,ESMA_Pseudocode_Changes.pdf,07_ESMA_Revision\ESMA_Pseudocode_Changes.pdf,
+,MOVE,Enhanced_vs_Standard_SMA_Ranking.docx,07_ESMA_Revision\Enhanced_vs_Standard_SMA_Ranking.docx,
+,MOVE,Enhanced_vs_Standard_SMA_Ranking.pdf,07_ESMA_Revision\Enhanced_vs_Standard_SMA_Ranking.pdf,
+,MOVE,Standard_vs_Enhanced_SMA_Results_1096-306.docx,07_ESMA_Revision\Standard_vs_Enhanced_SMA_Results_1096-306.docx,
+,MOVE,Standard_vs_Enhanced_SMA_Results_1096-306.pdf,07_ESMA_Revision\Standard_vs_Enhanced_SMA_Results_1096-306.pdf,
+,MOVE,enhanced_vs_standard_ranking.csv,07_ESMA_Revision\enhanced_vs_standard_ranking.csv,
+,REMOVE_EMPTY_DIR,06_Downloads,,
+D49,MOVE+RENAME,Equilibrium Optimizer A Novel Optimization Algorithm.pdf,01_Deduplicated\Equilibrium optimizer - A novel optimization algorithm.pdf,58a9c746dc158436ad06c75b193a26fc4450f3a188e28a3cc6d70e1d663b280a
+D49,COPY,01_Deduplicated\Equilibrium optimizer - A novel optimization algorithm.pdf,03_Organized\Objective 1\Equilibrium optimizer - A novel optimization algorithm.pdf,58a9c746dc158436ad06c75b193a26fc4450f3a188e28a3cc6d70e1d663b280a

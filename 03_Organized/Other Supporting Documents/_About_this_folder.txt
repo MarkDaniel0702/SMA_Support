@@ -1,0 +1,16 @@
+FOLDER: Other Supporting Documents
+
+What this folder means:
+Clinical and local context (Philippine oral-health burden, deep-learning dental studies, imaging
+guidelines) and general references that support the thesis but not a specific SOP/objective/metric.
+
+7 document(s). Files are copies named by the exact title printed on each PDF; the original files were not changed.
+See 00_Reports/Placement_Log.md for the reason each document is here, and 04_Evidence for the exact passages to highlight.
+
+- D12  Mao et al. (2025)  -  Automated Caries Detection Under Dental Restorations and Braces Using Deep Learning.pdf
+- D14  Mao et al. (2021)  -  Caries and Restoration Detection Using Bitewing Film Based on Transfer Learning with CNNs.pdf
+- D15  Hussain et al. (2017)  -  Common Benchmark Functions for Metaheuristic Evaluation - A Review.pdf
+- D18  European Commission (2012)  -  Cone Beam CT for Dental and Maxillofacial Radiology (Evidence-Based Guidelines).pdf
+- D32  DOH (2018)  -  National Survey on Oral Health (NSOH) in the Philippines 2018.pdf
+- D34  Oliveros-Villarico et al. (2024)  -  Prevalence and risk indicators of early childhood caries among toddlers in Caloocan City, Philippines - a cross-sectional study.pdf
+- D38  Cheng & De Waele (2024)  -  Weighted average algorithm - A novel meta-heuristic optimization algorithm based on the weighted average position concept.pdf

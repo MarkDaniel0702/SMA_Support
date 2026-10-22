@@ -1,0 +1,32 @@
+FOLDER: SOP3
+
+What this folder means:
+Evidence that fixed/iteration-based parameters (z, vb, vc, fixed exploration-exploitation balance)
+slow convergence or cause stagnation (the PROBLEM in SOP 3).
+
+21 document(s). Files are copies named by the exact title printed on each PDF; the original files were not changed.
+See 00_Reports/Placement_Log.md for the reason each document is here, and 04_Evidence for the exact passages to highlight.
+
+- D01  Tang et al. (2021)  -  A Modified Slime Mould Algorithm for Global Optimization.pdf
+- D02  Lai et al. (2026)  -  A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf
+- D03  Lu et al. (2020)  -  Adaptive online data-driven closed-loop parameter control strategy for swarm intelligence algorithm.pdf
+- D04  Aine et al. (2009)  -  Adaptive parameter control of evolutionary algorithms to improve quality-time trade-off.pdf
+- D05  Li et al. (2023)  -  Advanced slime mould algorithm incorporating differential evolution and Powell mechanism for engineering design.pdf
+- D06  Xiong et al. (2024)  -  An effective method for global optimization - Improved slime mould algorithm combine multiple strategies.pdf
+- D07  Sun et al. (2024)  -  An efficient weighted slime mould algorithm for engineering optimization.pdf
+- D08  Deng & Liu (2023)  -  An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf
+- D09  Li et al. (2025)  -  An Enhanced Slime Mould Algorithm Based on Best-Worst Management for Numerical Optimization Problems.pdf
+- D10  Yin et al. (2022)  -  An equilibrium optimizer slime mould algorithm for inverse kinematics of the 7-DOF robotic manipulator.pdf
+- D19  Lin et al. (2021)  -  Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf
+- D20  Conteh & Du (2025)  -  Enhanced slime mould algorithm with chaotic and orthogonal optimization-based learning for improved severity prediction accuracy in malaria....pdf
+- D22  Li et al. (2024)  -  HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf
+- D26  Zhang et al. (2023)  -  Improved slime mould algorithm based on hybrid strategy optimization of Cauchy mutation and simulated annealing.pdf
+- D27  Kaveh et al. (2022)  -  Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf
+- D29  Zhang & Sanderson (2009)  -  JADE - Adaptive Differential Evolution With Optional External Archive.pdf
+- D30  Jiang et al. (2023)  -  Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf
+- D31  Duan et al. (2025)  -  Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems.pdf
+- D35  Li et al. (2020)  -  Slime mould algorithm - A new method for stochastic optimization.pdf
+- D36  Bei et al. (2024)  -  Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf
+- D43  Eiben et al. (1999)  -  Parameter Control in Evolutionary Algorithms.pdf
+
+Note (2026-10-19): D40-D48 were added from ESMA_Panel_Revision_Papers.md; see 00_Reports/Placement_Log.md for how they were placed.

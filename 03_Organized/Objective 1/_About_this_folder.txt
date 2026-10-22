@@ -1,0 +1,24 @@
+FOLDER: Objective 1
+
+What this folder means:
+Evidence for the TECHNIQUE of Objective 1: guiding the search by several good solutions (top-k /
+weighted / sampled leaders) instead of one.
+
+15 document(s). Files are copies named by the exact title printed on each PDF; the original files were not changed.
+See 00_Reports/Placement_Log.md for the reason each document is here, and 04_Evidence for the exact passages to highlight.
+
+- D02  Lai et al. (2026)  -  A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf
+- D05  Li et al. (2023)  -  Advanced slime mould algorithm incorporating differential evolution and Powell mechanism for engineering design.pdf
+- D06  Xiong et al. (2024)  -  An effective method for global optimization - Improved slime mould algorithm combine multiple strategies.pdf
+- D07  Sun et al. (2024)  -  An efficient weighted slime mould algorithm for engineering optimization.pdf
+- D09  Li et al. (2025)  -  An Enhanced Slime Mould Algorithm Based on Best-Worst Management for Numerical Optimization Problems.pdf
+- D10  Yin et al. (2022)  -  An equilibrium optimizer slime mould algorithm for inverse kinematics of the 7-DOF robotic manipulator.pdf
+- D11  Han et al. (2026)  -  An Improved Red-Billed Blue Magpie Optimization for Function Optimization and Engineering Problems.pdf
+- D17  Liang et al. (2006)  -  Comprehensive Learning Particle Swarm Optimizer for Global Optimization of Multimodal Functions.pdf
+- D21  Mirjalili et al. (2014)  -  Grey Wolf Optimizer.pdf
+- D22  Li et al. (2024)  -  HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf
+- D29  Zhang & Sanderson (2009)  -  JADE - Adaptive Differential Evolution With Optional External Archive.pdf
+- D30  Jiang et al. (2023)  -  Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf
+- D36  Bei et al. (2024)  -  Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf
+- D39  Wang et al. (2023)  -  Weighted-leader search - A new choice in metaheuristic and its application in real-world large-scale optimization.pdf
+- D49  Faramarzi et al. (2020)  -  Equilibrium optimizer - A novel optimization algorithm.pdf

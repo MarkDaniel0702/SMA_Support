@@ -1,0 +1,241 @@
+﻿Doc ID,Action,Old path,New path
+D48,RENAME,01_Deduplicated/(1+1)-CMA-ES with Margin for Discrete and Mixed-Integer Problems.pdf,01_Deduplicated/2023_Watanabe_CMAES_with_Margin.pdf
+D01,RENAME,01_Deduplicated/A Modified Slime Mould Algorithm for Global Optimization.pdf,01_Deduplicated/2021_Tang_Modified_SMA.pdf
+D41,RENAME,01_Deduplicated/A Restart CMA Evolution Strategy With Increasing Population Size.pdf,01_Deduplicated/2005_Auger_Restart_CMAES_IPOP.pdf
+D02,RENAME,01_Deduplicated/A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf,01_Deduplicated/2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+D03,RENAME,01_Deduplicated/Adaptive online data-driven closed-loop parameter control strategy for swarm intelligence algorithm.pdf,01_Deduplicated/2020_Lu_Closed_Loop_Parameter_Control.pdf
+D04,RENAME,01_Deduplicated/Adaptive parameter control of evolutionary algorithms to improve quality-time trade-off.pdf,01_Deduplicated/2009_Aine_Adaptive_Parameter_Control_Quality_Time.pdf
+D05,RENAME,01_Deduplicated/Advanced slime mould algorithm incorporating differential evolution and Powell mechanism for engineering design.pdf,01_Deduplicated/2023_Li_PSMADE_DE_Powell.pdf
+D09,RENAME,01_Deduplicated/An Enhanced Slime Mould Algorithm Based on Best-Worst Management for Numerical Optimization Problems.pdf,01_Deduplicated/2025_Li_BWSMA_Best_Worst_Management.pdf
+D11,RENAME,01_Deduplicated/An Improved Red-Billed Blue Magpie Optimization for Function Optimization and Engineering Problems.pdf,01_Deduplicated/2026_Han_IRBMO_Red_Billed_Blue_Magpie.pdf
+D06,RENAME,01_Deduplicated/An effective method for global optimization - Improved slime mould algorithm combine multiple strategies.pdf,01_Deduplicated/2024_Xiong_EISMA_Multiple_Strategies.pdf
+D07,RENAME,01_Deduplicated/An efficient weighted slime mould algorithm for engineering optimization.pdf,01_Deduplicated/2024_Sun_Weighted_SMA.pdf
+D08,RENAME,01_Deduplicated/An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf,01_Deduplicated/2023_Deng_AGSMA_Adaptive_Grouping.pdf
+D10,RENAME,01_Deduplicated/An equilibrium optimizer slime mould algorithm for inverse kinematics of the 7-DOF robotic manipulator.pdf,01_Deduplicated/2022_Yin_EOSMA_Equilibrium_Optimizer_SMA.pdf
+D12,RENAME,01_Deduplicated/Automated Caries Detection Under Dental Restorations and Braces Using Deep Learning.pdf,01_Deduplicated/2025_Mao_Caries_Under_Restorations_Braces.pdf
+D13,RENAME,01_Deduplicated/Boosted local dimensional mutation and all-dimensional neighborhood slime mould algorithm for feature selection.pdf,01_Deduplicated/nd_Zhou_Boosted_SMA_Feature_Selection.pdf
+D14,RENAME,01_Deduplicated/Caries and Restoration Detection Using Bitewing Film Based on Transfer Learning with CNNs.pdf,01_Deduplicated/2021_Mao_Bitewing_Caries_Transfer_Learning.pdf
+D15,RENAME,01_Deduplicated/Common Benchmark Functions for Metaheuristic Evaluation - A Review.pdf,01_Deduplicated/2017_Hussain_Benchmark_Functions_Review.pdf
+D16,RENAME,01_Deduplicated/Comparative Analysis of Low Discrepancy Sequence-Based Initialization Approaches Using Population-Based Algorithms for Solving the Global....pdf,01_Deduplicated/2021_Bangyal_Low_Discrepancy_Initialization.pdf
+D17,RENAME,01_Deduplicated/Comprehensive Learning Particle Swarm Optimizer for Global Optimization of Multimodal Functions.pdf,01_Deduplicated/2006_Liang_CLPSO.pdf
+D18,RENAME,01_Deduplicated/Cone Beam CT for Dental and Maxillofacial Radiology (Evidence-Based Guidelines).pdf,01_Deduplicated/2012_EuropeanCommission_CBCT_Dental_Guidelines_RP172.pdf
+D19,RENAME,01_Deduplicated/Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf,01_Deduplicated/2021_Lin_ESMA_Levy_QOBL_Thresholding.pdf
+D20,RENAME,01_Deduplicated/Enhanced slime mould algorithm with chaotic and orthogonal optimization-based learning for improved severity prediction accuracy in malaria....pdf,01_Deduplicated/2025_Conteh_iSMA_Chaotic_Orthogonal.pdf
+D49,RENAME,01_Deduplicated/Equilibrium optimizer - A novel optimization algorithm.pdf,01_Deduplicated/2020_Faramarzi_Equilibrium_Optimizer.pdf
+D45,RENAME,01_Deduplicated/Evolutionary Algorithms - How to Cope With Plateaus of Constant Fitness and When to Reject Strings of the Same Fitness.pdf,01_Deduplicated/2001_Jansen_Plateaus_Equal_Fitness_Acceptance.pdf
+D21,RENAME,01_Deduplicated/Grey Wolf Optimizer.pdf,01_Deduplicated/2014_Mirjalili_Grey_Wolf_Optimizer.pdf
+D22,RENAME,01_Deduplicated/HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf,01_Deduplicated/2024_Li_HKTSMA.pdf
+D23,RENAME,01_Deduplicated/HSMA_WOA - a hybrid novel Slime mould algorithm with whale optimization algorithm for tackling the image segmentation problem of chest....pdf,01_Deduplicated/2020_AbdelBasset_HSMA_WOA_Chest_Xray.pdf
+D24,RENAME,01_Deduplicated/Improved Initialization Method for Metaheuristic Algorithms - A Novel Search Space View.pdf,01_Deduplicated/2021_Li_Improved_Initialization_Search_Space_View.pdf
+D25,RENAME,01_Deduplicated/Improved Latin hypercube sampling initialization-based whale optimization algorithm for COVID-19 X-ray multi-threshold image segmentation.pdf,01_Deduplicated/2024_Wang_LHS_WOA_Xray_Thresholding.pdf
+D26,RENAME,01_Deduplicated/Improved slime mould algorithm based on hybrid strategy optimization of Cauchy mutation and simulated annealing.pdf,01_Deduplicated/2023_Zhang_SMA_CSA_Cauchy_Annealing.pdf
+D27,RENAME,01_Deduplicated/Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf,01_Deduplicated/2022_Kaveh_ISMA_Elitist.pdf
+D28,RENAME,01_Deduplicated/Initialisation Approaches for Population-Based Metaheuristic Algorithms - A Comprehensive Review.pdf,01_Deduplicated/2022_Agushaka_Initialisation_Approaches_Review.pdf
+D29,RENAME,01_Deduplicated/JADE - Adaptive Differential Evolution With Optional External Archive.pdf,01_Deduplicated/2009_Zhang_JADE.pdf
+D46,RENAME,01_Deduplicated/Learning Probability Distributions in Continuous Evolutionary Algorithms - A Comparative Review.pdf,01_Deduplicated/2004_Kern_Learning_Probability_Distributions_EAs.pdf
+D44,RENAME,01_Deduplicated/Multi-Level Thresholding Color Image Segmentation Using Modified Gray Wolf Optimizer.pdf,01_Deduplicated/2024_Hu_Modified_GWO_Thresholding.pdf
+D30,RENAME,01_Deduplicated/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,01_Deduplicated/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D31,RENAME,01_Deduplicated/Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems.pdf,01_Deduplicated/2025_Duan_QCMSMA.pdf
+D32,RENAME,01_Deduplicated/National Survey on Oral Health (NSOH) in the Philippines 2018.pdf,01_Deduplicated/2018_DOH_National_Oral_Health_Survey.pdf
+D43,RENAME,01_Deduplicated/Parameter Control in Evolutionary Algorithms.pdf,01_Deduplicated/1999_Eiben_Parameter_Control_EAs.pdf
+D33,RENAME,01_Deduplicated/Particle Swarm Optimization.pdf,01_Deduplicated/1995_Kennedy_Particle_Swarm_Optimization.pdf
+D40,RENAME,01_Deduplicated/Precise Runtime Analysis for Plateau Functions.pdf,01_Deduplicated/2021_Antipov_Plateau_Runtime_Analysis.pdf
+D34,RENAME,"01_Deduplicated/Prevalence and risk indicators of early childhood caries among toddlers in Caloocan City, Philippines - a cross-sectional study.pdf",01_Deduplicated/2024_OliverosVillarico_Early_Childhood_Caries_Caloocan.pdf
+D47,RENAME,01_Deduplicated/Self-Adapting Particle Swarm Optimization for continuous black box optimization.pdf,01_Deduplicated/2022_Okulewicz_Self_Adapting_PSO.pdf
+D42,RENAME,01_Deduplicated/Self-Adjusting Mutation Rates with Provably Optimal Success Rules.pdf,01_Deduplicated/2019_Doerr_Self_Adjusting_Mutation_One_Fifth.pdf
+D35,RENAME,01_Deduplicated/Slime mould algorithm - A new method for stochastic optimization.pdf,01_Deduplicated/2020_Li_SMA_Original.pdf
+D36,RENAME,01_Deduplicated/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,01_Deduplicated/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+D37,RENAME,01_Deduplicated/The Whale Optimization Algorithm.pdf,01_Deduplicated/2016_Mirjalili_Whale_Optimization_Algorithm.pdf
+D38,RENAME,01_Deduplicated/Weighted average algorithm - A novel meta-heuristic optimization algorithm based on the weighted average position concept.pdf,01_Deduplicated/2024_Cheng_Weighted_Average_Algorithm.pdf
+D39,RENAME,01_Deduplicated/Weighted-leader search - A new choice in metaheuristic and its application in real-world large-scale optimization.pdf,01_Deduplicated/2023_Wang_Weighted_Leader_Search.pdf
+D02,RENAME_COPY,03_Organized/Accuracy/A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf,03_Organized/Accuracy/2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+D08,RENAME_COPY,03_Organized/Accuracy/An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf,03_Organized/Accuracy/2023_Deng_AGSMA_Adaptive_Grouping.pdf
+D16,RENAME_COPY,03_Organized/Accuracy/Comparative Analysis of Low Discrepancy Sequence-Based Initialization Approaches Using Population-Based Algorithms for Solving the Global....pdf,03_Organized/Accuracy/2021_Bangyal_Low_Discrepancy_Initialization.pdf
+D19,RENAME_COPY,03_Organized/Accuracy/Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf,03_Organized/Accuracy/2021_Lin_ESMA_Levy_QOBL_Thresholding.pdf
+D22,RENAME_COPY,03_Organized/Accuracy/HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf,03_Organized/Accuracy/2024_Li_HKTSMA.pdf
+D23,RENAME_COPY,03_Organized/Accuracy/HSMA_WOA - a hybrid novel Slime mould algorithm with whale optimization algorithm for tackling the image segmentation problem of chest....pdf,03_Organized/Accuracy/2020_AbdelBasset_HSMA_WOA_Chest_Xray.pdf
+D24,RENAME_COPY,03_Organized/Accuracy/Improved Initialization Method for Metaheuristic Algorithms - A Novel Search Space View.pdf,03_Organized/Accuracy/2021_Li_Improved_Initialization_Search_Space_View.pdf
+D25,RENAME_COPY,03_Organized/Accuracy/Improved Latin hypercube sampling initialization-based whale optimization algorithm for COVID-19 X-ray multi-threshold image segmentation.pdf,03_Organized/Accuracy/2024_Wang_LHS_WOA_Xray_Thresholding.pdf
+D27,RENAME_COPY,03_Organized/Accuracy/Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf,03_Organized/Accuracy/2022_Kaveh_ISMA_Elitist.pdf
+D30,RENAME_COPY,03_Organized/Accuracy/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,03_Organized/Accuracy/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D36,RENAME_COPY,03_Organized/Accuracy/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,03_Organized/Accuracy/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+?,UNMATCHED,03_Organized/Accuracy/_About_this_folder.txt,
+D14,RENAME_COPY,03_Organized/Methodology/Caries and Restoration Detection Using Bitewing Film Based on Transfer Learning with CNNs.pdf,03_Organized/Methodology/2021_Mao_Bitewing_Caries_Transfer_Learning.pdf
+D19,RENAME_COPY,03_Organized/Methodology/Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf,03_Organized/Methodology/2021_Lin_ESMA_Levy_QOBL_Thresholding.pdf
+D21,RENAME_COPY,03_Organized/Methodology/Grey Wolf Optimizer.pdf,03_Organized/Methodology/2014_Mirjalili_Grey_Wolf_Optimizer.pdf
+D23,RENAME_COPY,03_Organized/Methodology/HSMA_WOA - a hybrid novel Slime mould algorithm with whale optimization algorithm for tackling the image segmentation problem of chest....pdf,03_Organized/Methodology/2020_AbdelBasset_HSMA_WOA_Chest_Xray.pdf
+D25,RENAME_COPY,03_Organized/Methodology/Improved Latin hypercube sampling initialization-based whale optimization algorithm for COVID-19 X-ray multi-threshold image segmentation.pdf,03_Organized/Methodology/2024_Wang_LHS_WOA_Xray_Thresholding.pdf
+D30,RENAME_COPY,03_Organized/Methodology/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,03_Organized/Methodology/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D33,RENAME_COPY,03_Organized/Methodology/Particle Swarm Optimization.pdf,03_Organized/Methodology/1995_Kennedy_Particle_Swarm_Optimization.pdf
+D35,RENAME_COPY,03_Organized/Methodology/Slime mould algorithm - A new method for stochastic optimization.pdf,03_Organized/Methodology/2020_Li_SMA_Original.pdf
+D36,RENAME_COPY,03_Organized/Methodology/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,03_Organized/Methodology/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+D37,RENAME_COPY,03_Organized/Methodology/The Whale Optimization Algorithm.pdf,03_Organized/Methodology/2016_Mirjalili_Whale_Optimization_Algorithm.pdf
+?,UNMATCHED,03_Organized/Methodology/_About_this_folder.txt,
+D02,RENAME_COPY,03_Organized/Objective 1/A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf,03_Organized/Objective 1/2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+D05,RENAME_COPY,03_Organized/Objective 1/Advanced slime mould algorithm incorporating differential evolution and Powell mechanism for engineering design.pdf,03_Organized/Objective 1/2023_Li_PSMADE_DE_Powell.pdf
+D09,RENAME_COPY,03_Organized/Objective 1/An Enhanced Slime Mould Algorithm Based on Best-Worst Management for Numerical Optimization Problems.pdf,03_Organized/Objective 1/2025_Li_BWSMA_Best_Worst_Management.pdf
+D11,RENAME_COPY,03_Organized/Objective 1/An Improved Red-Billed Blue Magpie Optimization for Function Optimization and Engineering Problems.pdf,03_Organized/Objective 1/2026_Han_IRBMO_Red_Billed_Blue_Magpie.pdf
+D06,RENAME_COPY,03_Organized/Objective 1/An effective method for global optimization - Improved slime mould algorithm combine multiple strategies.pdf,03_Organized/Objective 1/2024_Xiong_EISMA_Multiple_Strategies.pdf
+D07,RENAME_COPY,03_Organized/Objective 1/An efficient weighted slime mould algorithm for engineering optimization.pdf,03_Organized/Objective 1/2024_Sun_Weighted_SMA.pdf
+D10,RENAME_COPY,03_Organized/Objective 1/An equilibrium optimizer slime mould algorithm for inverse kinematics of the 7-DOF robotic manipulator.pdf,03_Organized/Objective 1/2022_Yin_EOSMA_Equilibrium_Optimizer_SMA.pdf
+D17,RENAME_COPY,03_Organized/Objective 1/Comprehensive Learning Particle Swarm Optimizer for Global Optimization of Multimodal Functions.pdf,03_Organized/Objective 1/2006_Liang_CLPSO.pdf
+D49,RENAME_COPY,03_Organized/Objective 1/Equilibrium optimizer - A novel optimization algorithm.pdf,03_Organized/Objective 1/2020_Faramarzi_Equilibrium_Optimizer.pdf
+D21,RENAME_COPY,03_Organized/Objective 1/Grey Wolf Optimizer.pdf,03_Organized/Objective 1/2014_Mirjalili_Grey_Wolf_Optimizer.pdf
+D22,RENAME_COPY,03_Organized/Objective 1/HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf,03_Organized/Objective 1/2024_Li_HKTSMA.pdf
+D29,RENAME_COPY,03_Organized/Objective 1/JADE - Adaptive Differential Evolution With Optional External Archive.pdf,03_Organized/Objective 1/2009_Zhang_JADE.pdf
+D30,RENAME_COPY,03_Organized/Objective 1/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,03_Organized/Objective 1/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D36,RENAME_COPY,03_Organized/Objective 1/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,03_Organized/Objective 1/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+D39,RENAME_COPY,03_Organized/Objective 1/Weighted-leader search - A new choice in metaheuristic and its application in real-world large-scale optimization.pdf,03_Organized/Objective 1/2023_Wang_Weighted_Leader_Search.pdf
+?,UNMATCHED,03_Organized/Objective 1/_About_this_folder.txt,
+D02,RENAME_COPY,03_Organized/Objective 2/A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf,03_Organized/Objective 2/2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+D07,RENAME_COPY,03_Organized/Objective 2/An efficient weighted slime mould algorithm for engineering optimization.pdf,03_Organized/Objective 2/2024_Sun_Weighted_SMA.pdf
+D16,RENAME_COPY,03_Organized/Objective 2/Comparative Analysis of Low Discrepancy Sequence-Based Initialization Approaches Using Population-Based Algorithms for Solving the Global....pdf,03_Organized/Objective 2/2021_Bangyal_Low_Discrepancy_Initialization.pdf
+D20,RENAME_COPY,03_Organized/Objective 2/Enhanced slime mould algorithm with chaotic and orthogonal optimization-based learning for improved severity prediction accuracy in malaria....pdf,03_Organized/Objective 2/2025_Conteh_iSMA_Chaotic_Orthogonal.pdf
+D45,RENAME_COPY,03_Organized/Objective 2/Evolutionary Algorithms - How to Cope With Plateaus of Constant Fitness and When to Reject Strings of the Same Fitness.pdf,03_Organized/Objective 2/2001_Jansen_Plateaus_Equal_Fitness_Acceptance.pdf
+D22,RENAME_COPY,03_Organized/Objective 2/HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf,03_Organized/Objective 2/2024_Li_HKTSMA.pdf
+D24,RENAME_COPY,03_Organized/Objective 2/Improved Initialization Method for Metaheuristic Algorithms - A Novel Search Space View.pdf,03_Organized/Objective 2/2021_Li_Improved_Initialization_Search_Space_View.pdf
+D25,RENAME_COPY,03_Organized/Objective 2/Improved Latin hypercube sampling initialization-based whale optimization algorithm for COVID-19 X-ray multi-threshold image segmentation.pdf,03_Organized/Objective 2/2024_Wang_LHS_WOA_Xray_Thresholding.pdf
+D27,RENAME_COPY,03_Organized/Objective 2/Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf,03_Organized/Objective 2/2022_Kaveh_ISMA_Elitist.pdf
+D28,RENAME_COPY,03_Organized/Objective 2/Initialisation Approaches for Population-Based Metaheuristic Algorithms - A Comprehensive Review.pdf,03_Organized/Objective 2/2022_Agushaka_Initialisation_Approaches_Review.pdf
+D44,RENAME_COPY,03_Organized/Objective 2/Multi-Level Thresholding Color Image Segmentation Using Modified Gray Wolf Optimizer.pdf,03_Organized/Objective 2/2024_Hu_Modified_GWO_Thresholding.pdf
+D30,RENAME_COPY,03_Organized/Objective 2/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,03_Organized/Objective 2/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D31,RENAME_COPY,03_Organized/Objective 2/Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems.pdf,03_Organized/Objective 2/2025_Duan_QCMSMA.pdf
+D40,RENAME_COPY,03_Organized/Objective 2/Precise Runtime Analysis for Plateau Functions.pdf,03_Organized/Objective 2/2021_Antipov_Plateau_Runtime_Analysis.pdf
+D36,RENAME_COPY,03_Organized/Objective 2/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,03_Organized/Objective 2/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+?,UNMATCHED,03_Organized/Objective 2/_About_this_folder.txt,
+D48,RENAME_COPY,03_Organized/Objective 3/(1+1)-CMA-ES with Margin for Discrete and Mixed-Integer Problems.pdf,03_Organized/Objective 3/2023_Watanabe_CMAES_with_Margin.pdf
+D41,RENAME_COPY,03_Organized/Objective 3/A Restart CMA Evolution Strategy With Increasing Population Size.pdf,03_Organized/Objective 3/2005_Auger_Restart_CMAES_IPOP.pdf
+D02,RENAME_COPY,03_Organized/Objective 3/A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf,03_Organized/Objective 3/2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+D03,RENAME_COPY,03_Organized/Objective 3/Adaptive online data-driven closed-loop parameter control strategy for swarm intelligence algorithm.pdf,03_Organized/Objective 3/2020_Lu_Closed_Loop_Parameter_Control.pdf
+D04,RENAME_COPY,03_Organized/Objective 3/Adaptive parameter control of evolutionary algorithms to improve quality-time trade-off.pdf,03_Organized/Objective 3/2009_Aine_Adaptive_Parameter_Control_Quality_Time.pdf
+D09,RENAME_COPY,03_Organized/Objective 3/An Enhanced Slime Mould Algorithm Based on Best-Worst Management for Numerical Optimization Problems.pdf,03_Organized/Objective 3/2025_Li_BWSMA_Best_Worst_Management.pdf
+D08,RENAME_COPY,03_Organized/Objective 3/An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf,03_Organized/Objective 3/2023_Deng_AGSMA_Adaptive_Grouping.pdf
+D20,RENAME_COPY,03_Organized/Objective 3/Enhanced slime mould algorithm with chaotic and orthogonal optimization-based learning for improved severity prediction accuracy in malaria....pdf,03_Organized/Objective 3/2025_Conteh_iSMA_Chaotic_Orthogonal.pdf
+D29,RENAME_COPY,03_Organized/Objective 3/JADE - Adaptive Differential Evolution With Optional External Archive.pdf,03_Organized/Objective 3/2009_Zhang_JADE.pdf
+D46,RENAME_COPY,03_Organized/Objective 3/Learning Probability Distributions in Continuous Evolutionary Algorithms - A Comparative Review.pdf,03_Organized/Objective 3/2004_Kern_Learning_Probability_Distributions_EAs.pdf
+D30,RENAME_COPY,03_Organized/Objective 3/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,03_Organized/Objective 3/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D47,RENAME_COPY,03_Organized/Objective 3/Self-Adapting Particle Swarm Optimization for continuous black box optimization.pdf,03_Organized/Objective 3/2022_Okulewicz_Self_Adapting_PSO.pdf
+D42,RENAME_COPY,03_Organized/Objective 3/Self-Adjusting Mutation Rates with Provably Optimal Success Rules.pdf,03_Organized/Objective 3/2019_Doerr_Self_Adjusting_Mutation_One_Fifth.pdf
+D36,RENAME_COPY,03_Organized/Objective 3/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,03_Organized/Objective 3/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+?,UNMATCHED,03_Organized/Objective 3/_About_this_folder.txt,
+D12,RENAME_COPY,03_Organized/Other Supporting Documents/Automated Caries Detection Under Dental Restorations and Braces Using Deep Learning.pdf,03_Organized/Other Supporting Documents/2025_Mao_Caries_Under_Restorations_Braces.pdf
+D14,RENAME_COPY,03_Organized/Other Supporting Documents/Caries and Restoration Detection Using Bitewing Film Based on Transfer Learning with CNNs.pdf,03_Organized/Other Supporting Documents/2021_Mao_Bitewing_Caries_Transfer_Learning.pdf
+D15,RENAME_COPY,03_Organized/Other Supporting Documents/Common Benchmark Functions for Metaheuristic Evaluation - A Review.pdf,03_Organized/Other Supporting Documents/2017_Hussain_Benchmark_Functions_Review.pdf
+D18,RENAME_COPY,03_Organized/Other Supporting Documents/Cone Beam CT for Dental and Maxillofacial Radiology (Evidence-Based Guidelines).pdf,03_Organized/Other Supporting Documents/2012_EuropeanCommission_CBCT_Dental_Guidelines_RP172.pdf
+D32,RENAME_COPY,03_Organized/Other Supporting Documents/National Survey on Oral Health (NSOH) in the Philippines 2018.pdf,03_Organized/Other Supporting Documents/2018_DOH_National_Oral_Health_Survey.pdf
+D34,RENAME_COPY,"03_Organized/Other Supporting Documents/Prevalence and risk indicators of early childhood caries among toddlers in Caloocan City, Philippines - a cross-sectional study.pdf",03_Organized/Other Supporting Documents/2024_OliverosVillarico_Early_Childhood_Caries_Caloocan.pdf
+D38,RENAME_COPY,03_Organized/Other Supporting Documents/Weighted average algorithm - A novel meta-heuristic optimization algorithm based on the weighted average position concept.pdf,03_Organized/Other Supporting Documents/2024_Cheng_Weighted_Average_Algorithm.pdf
+?,UNMATCHED,03_Organized/Other Supporting Documents/_About_this_folder.txt,
+D02,RENAME_COPY,03_Organized/Performance/A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf,03_Organized/Performance/2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+D04,RENAME_COPY,03_Organized/Performance/Adaptive parameter control of evolutionary algorithms to improve quality-time trade-off.pdf,03_Organized/Performance/2009_Aine_Adaptive_Parameter_Control_Quality_Time.pdf
+D05,RENAME_COPY,03_Organized/Performance/Advanced slime mould algorithm incorporating differential evolution and Powell mechanism for engineering design.pdf,03_Organized/Performance/2023_Li_PSMADE_DE_Powell.pdf
+D06,RENAME_COPY,03_Organized/Performance/An effective method for global optimization - Improved slime mould algorithm combine multiple strategies.pdf,03_Organized/Performance/2024_Xiong_EISMA_Multiple_Strategies.pdf
+D07,RENAME_COPY,03_Organized/Performance/An efficient weighted slime mould algorithm for engineering optimization.pdf,03_Organized/Performance/2024_Sun_Weighted_SMA.pdf
+D08,RENAME_COPY,03_Organized/Performance/An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf,03_Organized/Performance/2023_Deng_AGSMA_Adaptive_Grouping.pdf
+D13,RENAME_COPY,03_Organized/Performance/Boosted local dimensional mutation and all-dimensional neighborhood slime mould algorithm for feature selection.pdf,03_Organized/Performance/nd_Zhou_Boosted_SMA_Feature_Selection.pdf
+D16,RENAME_COPY,03_Organized/Performance/Comparative Analysis of Low Discrepancy Sequence-Based Initialization Approaches Using Population-Based Algorithms for Solving the Global....pdf,03_Organized/Performance/2021_Bangyal_Low_Discrepancy_Initialization.pdf
+D19,RENAME_COPY,03_Organized/Performance/Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf,03_Organized/Performance/2021_Lin_ESMA_Levy_QOBL_Thresholding.pdf
+D22,RENAME_COPY,03_Organized/Performance/HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf,03_Organized/Performance/2024_Li_HKTSMA.pdf
+D23,RENAME_COPY,03_Organized/Performance/HSMA_WOA - a hybrid novel Slime mould algorithm with whale optimization algorithm for tackling the image segmentation problem of chest....pdf,03_Organized/Performance/2020_AbdelBasset_HSMA_WOA_Chest_Xray.pdf
+D25,RENAME_COPY,03_Organized/Performance/Improved Latin hypercube sampling initialization-based whale optimization algorithm for COVID-19 X-ray multi-threshold image segmentation.pdf,03_Organized/Performance/2024_Wang_LHS_WOA_Xray_Thresholding.pdf
+D26,RENAME_COPY,03_Organized/Performance/Improved slime mould algorithm based on hybrid strategy optimization of Cauchy mutation and simulated annealing.pdf,03_Organized/Performance/2023_Zhang_SMA_CSA_Cauchy_Annealing.pdf
+D27,RENAME_COPY,03_Organized/Performance/Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf,03_Organized/Performance/2022_Kaveh_ISMA_Elitist.pdf
+D30,RENAME_COPY,03_Organized/Performance/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,03_Organized/Performance/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D35,RENAME_COPY,03_Organized/Performance/Slime mould algorithm - A new method for stochastic optimization.pdf,03_Organized/Performance/2020_Li_SMA_Original.pdf
+D36,RENAME_COPY,03_Organized/Performance/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,03_Organized/Performance/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+?,UNMATCHED,03_Organized/Performance/_About_this_folder.txt,
+D01,RENAME_COPY,03_Organized/SOP1/A Modified Slime Mould Algorithm for Global Optimization.pdf,03_Organized/SOP1/2021_Tang_Modified_SMA.pdf
+D02,RENAME_COPY,03_Organized/SOP1/A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf,03_Organized/SOP1/2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+D05,RENAME_COPY,03_Organized/SOP1/Advanced slime mould algorithm incorporating differential evolution and Powell mechanism for engineering design.pdf,03_Organized/SOP1/2023_Li_PSMADE_DE_Powell.pdf
+D09,RENAME_COPY,03_Organized/SOP1/An Enhanced Slime Mould Algorithm Based on Best-Worst Management for Numerical Optimization Problems.pdf,03_Organized/SOP1/2025_Li_BWSMA_Best_Worst_Management.pdf
+D06,RENAME_COPY,03_Organized/SOP1/An effective method for global optimization - Improved slime mould algorithm combine multiple strategies.pdf,03_Organized/SOP1/2024_Xiong_EISMA_Multiple_Strategies.pdf
+D07,RENAME_COPY,03_Organized/SOP1/An efficient weighted slime mould algorithm for engineering optimization.pdf,03_Organized/SOP1/2024_Sun_Weighted_SMA.pdf
+D08,RENAME_COPY,03_Organized/SOP1/An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf,03_Organized/SOP1/2023_Deng_AGSMA_Adaptive_Grouping.pdf
+D10,RENAME_COPY,03_Organized/SOP1/An equilibrium optimizer slime mould algorithm for inverse kinematics of the 7-DOF robotic manipulator.pdf,03_Organized/SOP1/2022_Yin_EOSMA_Equilibrium_Optimizer_SMA.pdf
+D13,RENAME_COPY,03_Organized/SOP1/Boosted local dimensional mutation and all-dimensional neighborhood slime mould algorithm for feature selection.pdf,03_Organized/SOP1/nd_Zhou_Boosted_SMA_Feature_Selection.pdf
+D17,RENAME_COPY,03_Organized/SOP1/Comprehensive Learning Particle Swarm Optimizer for Global Optimization of Multimodal Functions.pdf,03_Organized/SOP1/2006_Liang_CLPSO.pdf
+D19,RENAME_COPY,03_Organized/SOP1/Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf,03_Organized/SOP1/2021_Lin_ESMA_Levy_QOBL_Thresholding.pdf
+D20,RENAME_COPY,03_Organized/SOP1/Enhanced slime mould algorithm with chaotic and orthogonal optimization-based learning for improved severity prediction accuracy in malaria....pdf,03_Organized/SOP1/2025_Conteh_iSMA_Chaotic_Orthogonal.pdf
+D22,RENAME_COPY,03_Organized/SOP1/HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf,03_Organized/SOP1/2024_Li_HKTSMA.pdf
+D26,RENAME_COPY,03_Organized/SOP1/Improved slime mould algorithm based on hybrid strategy optimization of Cauchy mutation and simulated annealing.pdf,03_Organized/SOP1/2023_Zhang_SMA_CSA_Cauchy_Annealing.pdf
+D27,RENAME_COPY,03_Organized/SOP1/Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf,03_Organized/SOP1/2022_Kaveh_ISMA_Elitist.pdf
+D29,RENAME_COPY,03_Organized/SOP1/JADE - Adaptive Differential Evolution With Optional External Archive.pdf,03_Organized/SOP1/2009_Zhang_JADE.pdf
+D30,RENAME_COPY,03_Organized/SOP1/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,03_Organized/SOP1/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D31,RENAME_COPY,03_Organized/SOP1/Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems.pdf,03_Organized/SOP1/2025_Duan_QCMSMA.pdf
+D35,RENAME_COPY,03_Organized/SOP1/Slime mould algorithm - A new method for stochastic optimization.pdf,03_Organized/SOP1/2020_Li_SMA_Original.pdf
+D36,RENAME_COPY,03_Organized/SOP1/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,03_Organized/SOP1/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+D39,RENAME_COPY,03_Organized/SOP1/Weighted-leader search - A new choice in metaheuristic and its application in real-world large-scale optimization.pdf,03_Organized/SOP1/2023_Wang_Weighted_Leader_Search.pdf
+?,UNMATCHED,03_Organized/SOP1/_About_this_folder.txt,
+D02,RENAME_COPY,03_Organized/SOP2/A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf,03_Organized/SOP2/2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+D07,RENAME_COPY,03_Organized/SOP2/An efficient weighted slime mould algorithm for engineering optimization.pdf,03_Organized/SOP2/2024_Sun_Weighted_SMA.pdf
+D16,RENAME_COPY,03_Organized/SOP2/Comparative Analysis of Low Discrepancy Sequence-Based Initialization Approaches Using Population-Based Algorithms for Solving the Global....pdf,03_Organized/SOP2/2021_Bangyal_Low_Discrepancy_Initialization.pdf
+D20,RENAME_COPY,03_Organized/SOP2/Enhanced slime mould algorithm with chaotic and orthogonal optimization-based learning for improved severity prediction accuracy in malaria....pdf,03_Organized/SOP2/2025_Conteh_iSMA_Chaotic_Orthogonal.pdf
+D22,RENAME_COPY,03_Organized/SOP2/HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf,03_Organized/SOP2/2024_Li_HKTSMA.pdf
+D24,RENAME_COPY,03_Organized/SOP2/Improved Initialization Method for Metaheuristic Algorithms - A Novel Search Space View.pdf,03_Organized/SOP2/2021_Li_Improved_Initialization_Search_Space_View.pdf
+D25,RENAME_COPY,03_Organized/SOP2/Improved Latin hypercube sampling initialization-based whale optimization algorithm for COVID-19 X-ray multi-threshold image segmentation.pdf,03_Organized/SOP2/2024_Wang_LHS_WOA_Xray_Thresholding.pdf
+D27,RENAME_COPY,03_Organized/SOP2/Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf,03_Organized/SOP2/2022_Kaveh_ISMA_Elitist.pdf
+D28,RENAME_COPY,03_Organized/SOP2/Initialisation Approaches for Population-Based Metaheuristic Algorithms - A Comprehensive Review.pdf,03_Organized/SOP2/2022_Agushaka_Initialisation_Approaches_Review.pdf
+D30,RENAME_COPY,03_Organized/SOP2/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,03_Organized/SOP2/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D31,RENAME_COPY,03_Organized/SOP2/Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems.pdf,03_Organized/SOP2/2025_Duan_QCMSMA.pdf
+D36,RENAME_COPY,03_Organized/SOP2/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,03_Organized/SOP2/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+?,UNMATCHED,03_Organized/SOP2/_About_this_folder.txt,
+D01,RENAME_COPY,03_Organized/SOP3/A Modified Slime Mould Algorithm for Global Optimization.pdf,03_Organized/SOP3/2021_Tang_Modified_SMA.pdf
+D02,RENAME_COPY,03_Organized/SOP3/A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf,03_Organized/SOP3/2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+D03,RENAME_COPY,03_Organized/SOP3/Adaptive online data-driven closed-loop parameter control strategy for swarm intelligence algorithm.pdf,03_Organized/SOP3/2020_Lu_Closed_Loop_Parameter_Control.pdf
+D04,RENAME_COPY,03_Organized/SOP3/Adaptive parameter control of evolutionary algorithms to improve quality-time trade-off.pdf,03_Organized/SOP3/2009_Aine_Adaptive_Parameter_Control_Quality_Time.pdf
+D05,RENAME_COPY,03_Organized/SOP3/Advanced slime mould algorithm incorporating differential evolution and Powell mechanism for engineering design.pdf,03_Organized/SOP3/2023_Li_PSMADE_DE_Powell.pdf
+D09,RENAME_COPY,03_Organized/SOP3/An Enhanced Slime Mould Algorithm Based on Best-Worst Management for Numerical Optimization Problems.pdf,03_Organized/SOP3/2025_Li_BWSMA_Best_Worst_Management.pdf
+D06,RENAME_COPY,03_Organized/SOP3/An effective method for global optimization - Improved slime mould algorithm combine multiple strategies.pdf,03_Organized/SOP3/2024_Xiong_EISMA_Multiple_Strategies.pdf
+D07,RENAME_COPY,03_Organized/SOP3/An efficient weighted slime mould algorithm for engineering optimization.pdf,03_Organized/SOP3/2024_Sun_Weighted_SMA.pdf
+D08,RENAME_COPY,03_Organized/SOP3/An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf,03_Organized/SOP3/2023_Deng_AGSMA_Adaptive_Grouping.pdf
+D10,RENAME_COPY,03_Organized/SOP3/An equilibrium optimizer slime mould algorithm for inverse kinematics of the 7-DOF robotic manipulator.pdf,03_Organized/SOP3/2022_Yin_EOSMA_Equilibrium_Optimizer_SMA.pdf
+D19,RENAME_COPY,03_Organized/SOP3/Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf,03_Organized/SOP3/2021_Lin_ESMA_Levy_QOBL_Thresholding.pdf
+D20,RENAME_COPY,03_Organized/SOP3/Enhanced slime mould algorithm with chaotic and orthogonal optimization-based learning for improved severity prediction accuracy in malaria....pdf,03_Organized/SOP3/2025_Conteh_iSMA_Chaotic_Orthogonal.pdf
+D22,RENAME_COPY,03_Organized/SOP3/HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf,03_Organized/SOP3/2024_Li_HKTSMA.pdf
+D26,RENAME_COPY,03_Organized/SOP3/Improved slime mould algorithm based on hybrid strategy optimization of Cauchy mutation and simulated annealing.pdf,03_Organized/SOP3/2023_Zhang_SMA_CSA_Cauchy_Annealing.pdf
+D27,RENAME_COPY,03_Organized/SOP3/Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf,03_Organized/SOP3/2022_Kaveh_ISMA_Elitist.pdf
+D29,RENAME_COPY,03_Organized/SOP3/JADE - Adaptive Differential Evolution With Optional External Archive.pdf,03_Organized/SOP3/2009_Zhang_JADE.pdf
+D30,RENAME_COPY,03_Organized/SOP3/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,03_Organized/SOP3/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D31,RENAME_COPY,03_Organized/SOP3/Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems.pdf,03_Organized/SOP3/2025_Duan_QCMSMA.pdf
+D43,RENAME_COPY,03_Organized/SOP3/Parameter Control in Evolutionary Algorithms.pdf,03_Organized/SOP3/1999_Eiben_Parameter_Control_EAs.pdf
+D35,RENAME_COPY,03_Organized/SOP3/Slime mould algorithm - A new method for stochastic optimization.pdf,03_Organized/SOP3/2020_Li_SMA_Original.pdf
+D36,RENAME_COPY,03_Organized/SOP3/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,03_Organized/SOP3/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+?,UNMATCHED,03_Organized/SOP3/_About_this_folder.txt,
+D04,RENAME_COPY,03_Organized/Speed/Adaptive parameter control of evolutionary algorithms to improve quality-time trade-off.pdf,03_Organized/Speed/2009_Aine_Adaptive_Parameter_Control_Quality_Time.pdf
+D09,RENAME_COPY,03_Organized/Speed/An Enhanced Slime Mould Algorithm Based on Best-Worst Management for Numerical Optimization Problems.pdf,03_Organized/Speed/2025_Li_BWSMA_Best_Worst_Management.pdf
+D08,RENAME_COPY,03_Organized/Speed/An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf,03_Organized/Speed/2023_Deng_AGSMA_Adaptive_Grouping.pdf
+D16,RENAME_COPY,03_Organized/Speed/Comparative Analysis of Low Discrepancy Sequence-Based Initialization Approaches Using Population-Based Algorithms for Solving the Global....pdf,03_Organized/Speed/2021_Bangyal_Low_Discrepancy_Initialization.pdf
+D19,RENAME_COPY,03_Organized/Speed/Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf,03_Organized/Speed/2021_Lin_ESMA_Levy_QOBL_Thresholding.pdf
+D22,RENAME_COPY,03_Organized/Speed/HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf,03_Organized/Speed/2024_Li_HKTSMA.pdf
+D23,RENAME_COPY,03_Organized/Speed/HSMA_WOA - a hybrid novel Slime mould algorithm with whale optimization algorithm for tackling the image segmentation problem of chest....pdf,03_Organized/Speed/2020_AbdelBasset_HSMA_WOA_Chest_Xray.pdf
+D24,RENAME_COPY,03_Organized/Speed/Improved Initialization Method for Metaheuristic Algorithms - A Novel Search Space View.pdf,03_Organized/Speed/2021_Li_Improved_Initialization_Search_Space_View.pdf
+D29,RENAME_COPY,03_Organized/Speed/JADE - Adaptive Differential Evolution With Optional External Archive.pdf,03_Organized/Speed/2009_Zhang_JADE.pdf
+D30,RENAME_COPY,03_Organized/Speed/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,03_Organized/Speed/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D31,RENAME_COPY,03_Organized/Speed/Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems.pdf,03_Organized/Speed/2025_Duan_QCMSMA.pdf
+D36,RENAME_COPY,03_Organized/Speed/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,03_Organized/Speed/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+?,UNMATCHED,03_Organized/Speed/_About_this_folder.txt,
+D01,RENAME_COPY,03_Organized/Validation/A Modified Slime Mould Algorithm for Global Optimization.pdf,03_Organized/Validation/2021_Tang_Modified_SMA.pdf
+D02,RENAME_COPY,03_Organized/Validation/A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf,03_Organized/Validation/2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+D05,RENAME_COPY,03_Organized/Validation/Advanced slime mould algorithm incorporating differential evolution and Powell mechanism for engineering design.pdf,03_Organized/Validation/2023_Li_PSMADE_DE_Powell.pdf
+D06,RENAME_COPY,03_Organized/Validation/An effective method for global optimization - Improved slime mould algorithm combine multiple strategies.pdf,03_Organized/Validation/2024_Xiong_EISMA_Multiple_Strategies.pdf
+D07,RENAME_COPY,03_Organized/Validation/An efficient weighted slime mould algorithm for engineering optimization.pdf,03_Organized/Validation/2024_Sun_Weighted_SMA.pdf
+D08,RENAME_COPY,03_Organized/Validation/An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf,03_Organized/Validation/2023_Deng_AGSMA_Adaptive_Grouping.pdf
+D13,RENAME_COPY,03_Organized/Validation/Boosted local dimensional mutation and all-dimensional neighborhood slime mould algorithm for feature selection.pdf,03_Organized/Validation/nd_Zhou_Boosted_SMA_Feature_Selection.pdf
+D19,RENAME_COPY,03_Organized/Validation/Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf,03_Organized/Validation/2021_Lin_ESMA_Levy_QOBL_Thresholding.pdf
+D20,RENAME_COPY,03_Organized/Validation/Enhanced slime mould algorithm with chaotic and orthogonal optimization-based learning for improved severity prediction accuracy in malaria....pdf,03_Organized/Validation/2025_Conteh_iSMA_Chaotic_Orthogonal.pdf
+D22,RENAME_COPY,03_Organized/Validation/HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf,03_Organized/Validation/2024_Li_HKTSMA.pdf
+D23,RENAME_COPY,03_Organized/Validation/HSMA_WOA - a hybrid novel Slime mould algorithm with whale optimization algorithm for tackling the image segmentation problem of chest....pdf,03_Organized/Validation/2020_AbdelBasset_HSMA_WOA_Chest_Xray.pdf
+D25,RENAME_COPY,03_Organized/Validation/Improved Latin hypercube sampling initialization-based whale optimization algorithm for COVID-19 X-ray multi-threshold image segmentation.pdf,03_Organized/Validation/2024_Wang_LHS_WOA_Xray_Thresholding.pdf
+D26,RENAME_COPY,03_Organized/Validation/Improved slime mould algorithm based on hybrid strategy optimization of Cauchy mutation and simulated annealing.pdf,03_Organized/Validation/2023_Zhang_SMA_CSA_Cauchy_Annealing.pdf
+D27,RENAME_COPY,03_Organized/Validation/Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf,03_Organized/Validation/2022_Kaveh_ISMA_Elitist.pdf
+D30,RENAME_COPY,03_Organized/Validation/Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf,03_Organized/Validation/2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+D31,RENAME_COPY,03_Organized/Validation/Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems.pdf,03_Organized/Validation/2025_Duan_QCMSMA.pdf
+D36,RENAME_COPY,03_Organized/Validation/Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf,03_Organized/Validation/2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+?,UNMATCHED,03_Organized/Validation/_About_this_folder.txt,
+-,MOVE,Slime Mould Algorithm (SMA) Oct 21 11PM Thesis Paper.docx,08_Thesis/2026-10-21_2300_Thesis_ESMA_Dental_OPG.docx
+-,MOVE,Slime Mould Algorithm (SMA) Oct 21 11PM Thesis Paper.md,08_Thesis/2026-10-21_2300_Thesis_ESMA_Dental_OPG.md
+-,MOVE,07_ESMA_Revision/ESMA_Pseudocode_Changes.md,07_ESMA_Revision/_superseded/ESMA_Pseudocode_Changes.md
+-,MOVE,07_ESMA_Revision/ESMA_Pseudocode_Changes.pdf,07_ESMA_Revision/_superseded/ESMA_Pseudocode_Changes.pdf
+-,RENAME,07_ESMA_Revision/ESMA_Pseudocode_Changes Oct 19 10PM.md,07_ESMA_Revision/ESMA_Pseudocode_Changes_2026-10-19_2200.md
+-,RENAME,07_ESMA_Revision/ESMA_Pseudocode_Changes Oct 19 10PM.pdf,07_ESMA_Revision/ESMA_Pseudocode_Changes_2026-10-19_2200.pdf
+-,RENAME_FOLDER,03_Organized/Other Supporting Documents,03_Organized/Background
