@@ -1,4 +1,4 @@
-﻿ID,Short citation,Exact title (from PDF),SOP1,SOP2,SOP3,Objective 1,Objective 2,Objective 3,Performance,Accuracy,Speed,Methodology,Validation,Other Supporting Documents
+﻿ID,Short citation,Exact title (from PDF),SOP1,SOP2,SOP3,Objective 1,Objective 2,Objective 3,Performance,Accuracy,Speed,Methodology,Validation,Background
 D01,Tang et al. (2021),A Modified Slime Mould Algorithm for Global Optimization,X,,X,,,,,,,,X,
 D02,Lai et al. (2026),A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery Degradation Models,X,X,X,X,X,X,X,X,,,X,
 D03,Lu et al. (2020),Adaptive online data-driven closed-loop parameter control strategy for swarm intelligence algorithm,,,X,,,X,,,,,,

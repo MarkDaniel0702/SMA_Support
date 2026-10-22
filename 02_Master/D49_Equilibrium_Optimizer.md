@@ -1,6 +1,6 @@
 # Equilibrium optimizer: A novel optimization algorithm
 
-Markdown conversion of `01_Deduplicated/Equilibrium optimizer - A novel optimization algorithm.pdf` (39 pages; pymupdf4llm). Same text as section D49 of `SMA_Master_Merged.md`. Source: journal pre-proof (accepted manuscript). Equations are mostly missing from the PDF text layer (blank gaps); figures are not extracted.
+Markdown conversion of `01_Deduplicated/2020_Faramarzi_Equilibrium_Optimizer.pdf` (39 pages; pymupdf4llm). Same text as section D49 of `SMA_Master_Merged.md`. Source: journal pre-proof (accepted manuscript). Equations are mostly missing from the PDF text layer (blank gaps); figures are not extracted.
 
 # D49 - Equilibrium optimizer: A novel optimization algorithm
 

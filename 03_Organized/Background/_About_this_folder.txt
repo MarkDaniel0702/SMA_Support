@@ -1,0 +1,16 @@
+FOLDER: Background
+
+What this folder means:
+Clinical and local context (Philippine oral-health burden, deep-learning dental studies, imaging
+guidelines) and general references that support the thesis but not a specific SOP/objective/metric.
+
+7 document(s). Files are copies named Year_FirstAuthor_ShortTitle.pdf (exact titles are in 00_Reports/Source_Catalog.csv); the original files were not changed.
+See 00_Reports/Placement_Log.md for the reason each document is here, and 04_Evidence for the exact passages to highlight.
+
+- D12  Mao et al. (2025)  -  2025_Mao_Caries_Under_Restorations_Braces.pdf
+- D14  Mao et al. (2021)  -  2021_Mao_Bitewing_Caries_Transfer_Learning.pdf
+- D15  Hussain et al. (2017)  -  2017_Hussain_Benchmark_Functions_Review.pdf
+- D18  European Commission (2012)  -  2012_EuropeanCommission_CBCT_Dental_Guidelines_RP172.pdf
+- D32  DOH (2018)  -  2018_DOH_National_Oral_Health_Survey.pdf
+- D34  Oliveros-Villarico et al. (2024)  -  2024_OliverosVillarico_Early_Childhood_Caries_Caloocan.pdf
+- D38  Cheng & De Waele (2024)  -  2024_Cheng_Weighted_Average_Algorithm.pdf

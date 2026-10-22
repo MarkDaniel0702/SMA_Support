@@ -4,23 +4,23 @@ What this folder means:
 Evidence for the TECHNIQUE of Objective 2: structured, space-filling initialization (Latin Hypercube
 Sampling and related low-discrepancy / stratified schemes).
 
-15 document(s). Files are copies named by the exact title printed on each PDF; the original files were not changed.
+15 document(s). Files are copies named Year_FirstAuthor_ShortTitle.pdf (exact titles are in 00_Reports/Source_Catalog.csv); the original files were not changed.
 See 00_Reports/Placement_Log.md for the reason each document is here, and 04_Evidence for the exact passages to highlight.
 
-- D02  Lai et al. (2026)  -  A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf
-- D07  Sun et al. (2024)  -  An efficient weighted slime mould algorithm for engineering optimization.pdf
-- D16  Bangyal et al. (2021)  -  Comparative Analysis of Low Discrepancy Sequence-Based Initialization Approaches Using Population-Based Algorithms for Solving the Global....pdf
-- D20  Conteh & Du (2025)  -  Enhanced slime mould algorithm with chaotic and orthogonal optimization-based learning for improved severity prediction accuracy in malaria....pdf
-- D22  Li et al. (2024)  -  HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf
-- D24  Li et al. (2021)  -  Improved Initialization Method for Metaheuristic Algorithms - A Novel Search Space View.pdf
-- D25  Wang et al. (2024)  -  Improved Latin hypercube sampling initialization-based whale optimization algorithm for COVID-19 X-ray multi-threshold image segmentation.pdf
-- D27  Kaveh et al. (2022)  -  Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf
-- D28  Agushaka & Ezugwu (2022)  -  Initialisation Approaches for Population-Based Metaheuristic Algorithms - A Comprehensive Review.pdf
-- D30  Jiang et al. (2023)  -  Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf
-- D31  Duan et al. (2025)  -  Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems.pdf
-- D36  Bei et al. (2024)  -  Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf
-- D40  Antipov & Doerr (2021)  -  Precise Runtime Analysis for Plateau Functions.pdf
-- D44  Hu et al. (2024)  -  Multi-Level Thresholding Color Image Segmentation Using Modified Gray Wolf Optimizer.pdf
-- D45  Jansen & Wegener (2001)  -  Evolutionary Algorithms - How to Cope With Plateaus of Constant Fitness and When to Reject Strings of the Same Fitness.pdf
+- D02  Lai et al. (2026)  -  2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+- D07  Sun et al. (2024)  -  2024_Sun_Weighted_SMA.pdf
+- D16  Bangyal et al. (2021)  -  2021_Bangyal_Low_Discrepancy_Initialization.pdf
+- D20  Conteh & Du (2025)  -  2025_Conteh_iSMA_Chaotic_Orthogonal.pdf
+- D22  Li et al. (2024)  -  2024_Li_HKTSMA.pdf
+- D24  Li et al. (2021)  -  2021_Li_Improved_Initialization_Search_Space_View.pdf
+- D25  Wang et al. (2024)  -  2024_Wang_LHS_WOA_Xray_Thresholding.pdf
+- D27  Kaveh et al. (2022)  -  2022_Kaveh_ISMA_Elitist.pdf
+- D28  Agushaka & Ezugwu (2022)  -  2022_Agushaka_Initialisation_Approaches_Review.pdf
+- D30  Jiang et al. (2023)  -  2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+- D31  Duan et al. (2025)  -  2025_Duan_QCMSMA.pdf
+- D36  Bei et al. (2024)  -  2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf
+- D40  Antipov & Doerr (2021)  -  2021_Antipov_Plateau_Runtime_Analysis.pdf
+- D44  Hu et al. (2024)  -  2024_Hu_Modified_GWO_Thresholding.pdf
+- D45  Jansen & Wegener (2001)  -  2001_Jansen_Plateaus_Equal_Fitness_Acceptance.pdf
 
 Note (2026-10-19): D40-D48 were added from ESMA_Panel_Revision_Papers.md; see 00_Reports/Placement_Log.md for how they were placed.

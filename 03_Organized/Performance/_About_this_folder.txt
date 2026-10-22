@@ -4,23 +4,23 @@ What this folder means:
 Papers that evaluate an enhanced algorithm against a baseline (ideally standard SMA) with defined
 performance measures (mean/SD, ranks, significance tests).
 
-17 document(s). Files are copies named by the exact title printed on each PDF; the original files were not changed.
+17 document(s). Files are copies named Year_FirstAuthor_ShortTitle.pdf (exact titles are in 00_Reports/Source_Catalog.csv); the original files were not changed.
 See 00_Reports/Placement_Log.md for the reason each document is here, and 04_Evidence for the exact passages to highlight.
 
-- D02  Lai et al. (2026)  -  A Symmetry-Guided Multi-Strategy Differential Hybrid Slime Mold Algorithm for Sustainable Microgrid Dispatch Under Refined Battery....pdf
-- D04  Aine et al. (2009)  -  Adaptive parameter control of evolutionary algorithms to improve quality-time trade-off.pdf
-- D05  Li et al. (2023)  -  Advanced slime mould algorithm incorporating differential evolution and Powell mechanism for engineering design.pdf
-- D06  Xiong et al. (2024)  -  An effective method for global optimization - Improved slime mould algorithm combine multiple strategies.pdf
-- D07  Sun et al. (2024)  -  An efficient weighted slime mould algorithm for engineering optimization.pdf
-- D08  Deng & Liu (2023)  -  An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf
-- D13  Zhou et al. (n.d.)  -  Boosted local dimensional mutation and all-dimensional neighborhood slime mould algorithm for feature selection.pdf
-- D16  Bangyal et al. (2021)  -  Comparative Analysis of Low Discrepancy Sequence-Based Initialization Approaches Using Population-Based Algorithms for Solving the Global....pdf
-- D19  Lin et al. (2021)  -  Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf
-- D22  Li et al. (2024)  -  HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf
-- D23  Abdel-Basset et al. (2020)  -  HSMA_WOA - a hybrid novel Slime mould algorithm with whale optimization algorithm for tackling the image segmentation problem of chest....pdf
-- D25  Wang et al. (2024)  -  Improved Latin hypercube sampling initialization-based whale optimization algorithm for COVID-19 X-ray multi-threshold image segmentation.pdf
-- D26  Zhang et al. (2023)  -  Improved slime mould algorithm based on hybrid strategy optimization of Cauchy mutation and simulated annealing.pdf
-- D27  Kaveh et al. (2022)  -  Improved slime mould algorithm with elitist strategy and its application to structural optimization with natural frequency constraints.pdf
-- D30  Jiang et al. (2023)  -  Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf
-- D35  Li et al. (2020)  -  Slime mould algorithm - A new method for stochastic optimization.pdf
-- D36  Bei et al. (2024)  -  Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf
+- D02  Lai et al. (2026)  -  2026_Lai_MDHSMA_Microgrid_Dispatch.pdf
+- D04  Aine et al. (2009)  -  2009_Aine_Adaptive_Parameter_Control_Quality_Time.pdf
+- D05  Li et al. (2023)  -  2023_Li_PSMADE_DE_Powell.pdf
+- D06  Xiong et al. (2024)  -  2024_Xiong_EISMA_Multiple_Strategies.pdf
+- D07  Sun et al. (2024)  -  2024_Sun_Weighted_SMA.pdf
+- D08  Deng & Liu (2023)  -  2023_Deng_AGSMA_Adaptive_Grouping.pdf
+- D13  Zhou et al. (n.d.)  -  nd_Zhou_Boosted_SMA_Feature_Selection.pdf
+- D16  Bangyal et al. (2021)  -  2021_Bangyal_Low_Discrepancy_Initialization.pdf
+- D19  Lin et al. (2021)  -  2021_Lin_ESMA_Levy_QOBL_Thresholding.pdf
+- D22  Li et al. (2024)  -  2024_Li_HKTSMA.pdf
+- D23  Abdel-Basset et al. (2020)  -  2020_AbdelBasset_HSMA_WOA_Chest_Xray.pdf
+- D25  Wang et al. (2024)  -  2024_Wang_LHS_WOA_Xray_Thresholding.pdf
+- D26  Zhang et al. (2023)  -  2023_Zhang_SMA_CSA_Cauchy_Annealing.pdf
+- D27  Kaveh et al. (2022)  -  2022_Kaveh_ISMA_Elitist.pdf
+- D30  Jiang et al. (2023)  -  2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+- D35  Li et al. (2020)  -  2020_Li_SMA_Original.pdf
+- D36  Bei et al. (2024)  -  2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf

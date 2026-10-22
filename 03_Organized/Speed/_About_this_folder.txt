@@ -4,18 +4,18 @@ What this folder means:
 Papers where convergence speed, runtime/CPU time or time-quality trade-off is measured or directly
 linked to the method (the thesis's runtime and iterations measures).
 
-12 document(s). Files are copies named by the exact title printed on each PDF; the original files were not changed.
+12 document(s). Files are copies named Year_FirstAuthor_ShortTitle.pdf (exact titles are in 00_Reports/Source_Catalog.csv); the original files were not changed.
 See 00_Reports/Placement_Log.md for the reason each document is here, and 04_Evidence for the exact passages to highlight.
 
-- D04  Aine et al. (2009)  -  Adaptive parameter control of evolutionary algorithms to improve quality-time trade-off.pdf
-- D08  Deng & Liu (2023)  -  An enhanced slime mould algorithm based on adaptive grouping technique for global optimization.pdf
-- D09  Li et al. (2025)  -  An Enhanced Slime Mould Algorithm Based on Best-Worst Management for Numerical Optimization Problems.pdf
-- D16  Bangyal et al. (2021)  -  Comparative Analysis of Low Discrepancy Sequence-Based Initialization Approaches Using Population-Based Algorithms for Solving the Global....pdf
-- D19  Lin et al. (2021)  -  Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures.pdf
-- D22  Li et al. (2024)  -  HKTSMA - An Improved Slime Mould Algorithm Based on Multiple Adaptive Strategies for Engineering Optimization Problems.pdf
-- D23  Abdel-Basset et al. (2020)  -  HSMA_WOA - a hybrid novel Slime mould algorithm with whale optimization algorithm for tackling the image segmentation problem of chest....pdf
-- D24  Li et al. (2021)  -  Improved Initialization Method for Metaheuristic Algorithms - A Novel Search Space View.pdf
-- D29  Zhang & Sanderson (2009)  -  JADE - Adaptive Differential Evolution With Optional External Archive.pdf
-- D30  Jiang et al. (2023)  -  Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy.pdf
-- D31  Duan et al. (2025)  -  Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems.pdf
-- D36  Bei et al. (2024)  -  Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image.pdf
+- D04  Aine et al. (2009)  -  2009_Aine_Adaptive_Parameter_Control_Quality_Time.pdf
+- D08  Deng & Liu (2023)  -  2023_Deng_AGSMA_Adaptive_Grouping.pdf
+- D09  Li et al. (2025)  -  2025_Li_BWSMA_Best_Worst_Management.pdf
+- D16  Bangyal et al. (2021)  -  2021_Bangyal_Low_Discrepancy_Initialization.pdf
+- D19  Lin et al. (2021)  -  2021_Lin_ESMA_Levy_QOBL_Thresholding.pdf
+- D22  Li et al. (2024)  -  2024_Li_HKTSMA.pdf
+- D23  Abdel-Basset et al. (2020)  -  2020_AbdelBasset_HSMA_WOA_Chest_Xray.pdf
+- D24  Li et al. (2021)  -  2021_Li_Improved_Initialization_Search_Space_View.pdf
+- D29  Zhang & Sanderson (2009)  -  2009_Zhang_JADE.pdf
+- D30  Jiang et al. (2023)  -  2023_Jiang_ISMA_Symmetric_Cross_Entropy.pdf
+- D31  Duan et al. (2025)  -  2025_Duan_QCMSMA.pdf
+- D36  Bei et al. (2024)  -  2024_Bei_SMA_MLS_Leadership_Self_Phagocytosis.pdf

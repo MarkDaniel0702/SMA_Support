@@ -6,7 +6,7 @@ Every unique PDF was placed from the **evidence rows** read in the PDFs (see `04
 
 - **SOP1 / SOP2 / SOP3** = documents with direct evidence about the *problem* (what goes wrong in standard SMA). **Objective 1 / 2 / 3** = direct evidence about the *technique* the objective uses. A document needs at least one direct (not merely indirect) passage for that folder.
 - **Performance / Accuracy / Speed / Methodology / Validation** were curated by reading each document's evidence rows (definitions below). Speed means speed or runtime is actually measured or directly linked to the method, not just that the paper says SMA is slow (that is SOP 3).
-- **Other Supporting Documents** = clinical/local context and general references, and any document with only weak or general support.
+- **Background** = clinical/local context and general references, and any document with only weak or general support.
 - The thesis states exactly three objectives; **no 'additional objectives'** are declared (the Random Forest and YOLO components are described as supplementary and exploratory), so there is no separate folder for them.
 - Strength labels: *Strong (direct)* = states the exact problem/mechanism/metric; *Moderate (direct)* = on-topic but only partly specific; *Moderate (direct, other host algorithm)* = the same technique shown on another algorithm; *Moderate/Weak (indirect)* = background or loosely related.
 - **Added 2026-10-19 (D40-D48):** these nine papers were placed from `ESMA_Panel_Revision_Papers.md` (the SOP / objective each is listed under), **not** by the stricter rule above (at least one direct passage read in the PDF). Evidence rows exist only for the five that have a highlight phrase on the list (D41, D42, D44, D45, D48); D40, D43, D46 and D47 have none yet. Re-check each placement once its evidence rows are read.
@@ -255,7 +255,7 @@ Papers that validate an SMA enhancement with ablation, Wilcoxon / Friedman tests
 | D31 | Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems (Duan et al. (2025)) | D31-6 p.8: "By successively removing one strategy, three variants of the algorithm were created." [Moderate (direct)] <br> D31-7 p.6: "the Wilcoxon rank-sum test was utilized to determine whether there were significant differences between the..." [Moderate (indirect)] |
 | D36 | Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image (Bei et al. (2024)) | D36-12 p.21: "SMA-MLS obtains excellent PSNR values in most of the images, with a total of 36 out of 40 experiments..." [Strong (direct)] <br> D36-13 p.19: "the Friedman mean rank of SMA, SMA1, SMA2, and SMA3 also gradually increases at the same threshold level,..." [Strong (direct)] |
 
-### Other Supporting Documents (7)
+### Background (7)
 
 Clinical and local context (Philippine oral-health burden, deep-learning dental studies, imaging guidelines) and general references that support the thesis but not a specific SOP/objective/metric.
 
@@ -284,13 +284,13 @@ Clinical and local context (Philippine oral-health burden, deep-learning dental 
 | D09 | An Enhanced Slime Mould Algorithm Based on Best-Worst Management for Numerical Optimization Problems (Li et al. (2025)) | SOP1; SOP3; Objective 1; Objective 3; Speed |  |
 | D10 | An equilibrium optimizer slime mould algorithm for inverse kinematics of the 7-DOF robotic manipulator (Yin et al. (2022)) | SOP1; SOP3; Objective 1 |  |
 | D11 | An Improved Red-Billed Blue Magpie Optimization for Function Optimization and Engineering Problems (Han et al. (2026)) | Objective 1 | Not an SMA paper; elite-archive guidance only. |
-| D12 | Automated Caries Detection Under Dental Restorations and Braces Using Deep Learning (Mao et al. (2025)) | Other Supporting Documents |  |
+| D12 | Automated Caries Detection Under Dental Restorations and Braces Using Deep Learning (Mao et al. (2025)) | Background |  |
 | D13 | Boosted local dimensional mutation and all-dimensional neighborhood slime mould algorithm for feature selection (Zhou et al. (n.d.)) | SOP1; Performance; Validation |  |
-| D14 | Caries and Restoration Detection Using Bitewing Film Based on Transfer Learning with CNNs (Mao et al. (2021)) | Methodology; Other Supporting Documents |  |
-| D15 | Common Benchmark Functions for Metaheuristic Evaluation: A Review (Hussain et al. (2017)) | Other Supporting Documents | General benchmark-evaluation review; indirect support only. |
+| D14 | Caries and Restoration Detection Using Bitewing Film Based on Transfer Learning with CNNs (Mao et al. (2021)) | Methodology; Background |  |
+| D15 | Common Benchmark Functions for Metaheuristic Evaluation: A Review (Hussain et al. (2017)) | Background | General benchmark-evaluation review; indirect support only. |
 | D16 | Comparative Analysis of Low Discrepancy Sequence-Based Initialization Approaches Using Population-Based Algorithms for Solving the Global Optimization Problems (Bangyal et al. (2021)) | SOP2; Objective 2; Performance; Accuracy; Speed |  |
 | D17 | Comprehensive Learning Particle Swarm Optimizer for Global Optimization of Multimodal Functions (Liang et al. (2006)) | SOP1; Objective 1 |  |
-| D18 | Cone Beam CT for Dental and Maxillofacial Radiology (Evidence-Based Guidelines) (European Commission (2012)) | Other Supporting Documents | A Cone Beam CT guideline; does not discuss panoramic image analysis. |
+| D18 | Cone Beam CT for Dental and Maxillofacial Radiology (Evidence-Based Guidelines) (European Commission (2012)) | Background | A Cone Beam CT guideline; does not discuss panoramic image analysis. |
 | D19 | Enhanced Slime Mould Algorithm for Multilevel Thresholding Image Segmentation Using Entropy Measures (Lin et al. (2021)) | SOP1; SOP3; Performance; Accuracy; Speed; Methodology; Validation | Quasi-OBL is used for exploitation/balance, not initialization; fitness is minimum cross-entropy. |
 | D20 | Enhanced slime mould algorithm with chaotic and orthogonal optimization-based learning for improved severity prediction accuracy in malaria patient outcomes (Conteh & Du (2025)) | SOP1; SOP2; SOP3; Objective 2; Objective 3; Validation | Initialization is chaotic (logistic map), not quasi-uniform; supports the SOP 2 problem, not the LHS technique. |
 | D21 | Grey Wolf Optimizer (Mirjalili et al. (2014)) | Objective 1; Methodology |  |
@@ -304,13 +304,13 @@ Clinical and local context (Philippine oral-health burden, deep-learning dental 
 | D29 | JADE: Adaptive Differential Evolution With Optional External Archive (Zhang & Sanderson (2009)) | SOP1; SOP3; Objective 1; Objective 3; Speed |  |
 | D30 | Multi-Level Thresholding Image Segmentation Based on Improved Slime Mould Algorithm and Symmetric Cross-Entropy (Jiang et al. (2023)) | SOP1; SOP2; SOP3; Objective 1; Objective 2; Objective 3; Performance; Accuracy; Speed; Methodology; Validation | Fitness is symmetric cross-entropy (outperformed Kapur at d = 4, 5 in its tests). |
 | D31 | Multi-Strategy Enhanced Slime Mould Algorithm for Optimization Problems (Duan et al. (2025)) | SOP1; SOP2; SOP3; Objective 2; Speed; Validation | No 'non-monopoly' mechanism; Cauchy scale parameter b is fixed at 0.01. |
-| D32 | National Survey on Oral Health (NSOH) in the Philippines 2018 (DOH (2018)) | Other Supporting Documents | Confirms 73% caries and 85.29% (age 5); no 'million' totals and nothing on radiograph/panoramic equipment. |
+| D32 | National Survey on Oral Health (NSOH) in the Philippines 2018 (DOH (2018)) | Background | Confirms 73% caries and 85.29% (age 5); no 'million' totals and nothing on radiograph/panoramic equipment. |
 | D33 | Particle Swarm Optimization (Kennedy & Eberhart (1995)) | Methodology |  |
-| D34 | Prevalence and risk indicators of early childhood caries among toddlers in Caloocan City, Philippines: a cross-sectional study (Oliveros-Villarico et al. (2024)) | Other Supporting Documents |  |
+| D34 | Prevalence and risk indicators of early childhood caries among toddlers in Caloocan City, Philippines: a cross-sectional study (Oliveros-Villarico et al. (2024)) | Background |  |
 | D35 | Slime mould algorithm: A new method for stochastic optimization (Li et al. (2020)) | SOP1; SOP3; Performance; Methodology |  |
 | D36 | Slime mould algorithm with mechanism of leadership and self-phagocytosis for multilevel thresholding of color image (Bei et al. (2024)) | SOP1; SOP2; SOP3; Objective 1; Objective 2; Objective 3; Performance; Accuracy; Speed; Methodology; Validation |  |
 | D37 | The Whale Optimization Algorithm (Mirjalili & Lewis (2016)) | Methodology |  |
-| D38 | Weighted average algorithm: A novel meta-heuristic optimization algorithm based on the weighted average position concept (Cheng & De Waele (2024)) | Other Supporting Documents | Weak, general support only (weighted average over the whole population). |
+| D38 | Weighted average algorithm: A novel meta-heuristic optimization algorithm based on the weighted average position concept (Cheng & De Waele (2024)) | Background | Weak, general support only (weighted average over the whole population). |
 | D39 | Weighted-leader search: A new choice in metaheuristic and its application in real-world large-scale optimization (Wang et al. (2023)) | SOP1; Objective 1 | Not an SMA paper; rank-ordered weights over top leaders; initial leader-set size K = 5. |
 | D40 | Precise Runtime Analysis for Plateau Functions (Antipov & Doerr (2021)) | Objective 2 | Added 2026-10-19; placement follows the panel list. |
 | D41 | A Restart CMA Evolution Strategy With Increasing Population Size (Auger & Hansen (2005)) | Objective 3 | Added 2026-10-19; placement follows the panel list. |
